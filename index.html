@@ -1,0 +1,2589 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="neon_noir">
+  <title>Strata Management Ordinance, 2019 (Cap. 76) — Sarawak Interactive Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+
+      /* Deep Midnight Navy Surfaces */
+      --background: #060918;
+      --background-elevated: #0a1026;
+      --surface-container-low: #0e1633;
+      --surface-container: #121c3d;
+      --surface-container-high: #192652;
+      --glass-bg: rgba(14, 22, 51, 0.74);
+      --glass-bg-strong: rgba(8, 13, 34, 0.88);
+      --glass-card-back: rgba(18, 28, 61, 0.92);
+      --glass-border: rgba(255, 255, 255, 0.14);
+      --glass-highlight: rgba(255, 255, 255, 0.06);
+
+      /* High-Contrast Typography Colours */
+      --on-surface: #f2f6ff;
+      --on-surface-variant: #b7c5e8;
+      --on-accent-dark: #060918;
+      --on-accent-light: #ffffff;
+
+      /* Borders & Structural Lines */
+      --outline: #47598a;
+      --outline-variant: #25335e;
+
+      /* Vivid Gradient Palette */
+      --violet: #8b5cf6;
+      --violet-bright: #b69cff;
+      --violet-tint: rgba(139, 92, 246, 0.16);
+      --violet-border: rgba(167, 139, 250, 0.45);
+      --violet-glow: rgba(139, 92, 246, 0.38);
+
+      --pink: #ff2d78;
+      --pink-bright: #ff77aa;
+      --pink-tint: rgba(255, 45, 120, 0.15);
+      --pink-border: rgba(255, 106, 163, 0.45);
+      --pink-glow: rgba(255, 45, 120, 0.35);
+
+      --cyan: #00e5ff;
+      --cyan-bright: #7af2ff;
+      --cyan-tint: rgba(0, 229, 255, 0.14);
+      --cyan-border: rgba(0, 229, 255, 0.45);
+      --cyan-glow: rgba(0, 229, 255, 0.34);
+
+      --orange: #ff7a2f;
+      --orange-bright: #ffaa75;
+      --orange-tint: rgba(255, 122, 47, 0.15);
+      --orange-border: rgba(255, 152, 92, 0.45);
+      --orange-glow: rgba(255, 122, 47, 0.34);
+
+      /* Style Tokens */
+      --primary: #ff2d78;
+      --on-primary: #ffffff;
+      --primary-container: #5a0b2c;
+      --on-primary-container: #ffd9e7;
+      --secondary: #00e5ff;
+      --tertiary: #ff7a2f;
+      --positive: #34d399;
+      --positive-tint: rgba(52, 211, 153, 0.16);
+      --positive-border: rgba(52, 211, 153, 0.45);
+      --warning: #fbbf24;
+      --warning-tint: rgba(251, 191, 36, 0.15);
+      --error: #fb7185;
+      --error-tint: rgba(251, 113, 133, 0.16);
+      --error-border: rgba(251, 113, 133, 0.48);
+      --on-error: #1d0409;
+      --focus: #00e5ff;
+
+      /* Data Series */
+      --data-1: #00e5ff;
+      --data-2: #b69cff;
+      --data-3: #ff77aa;
+      --data-4: #ffaa75;
+      --data-context: #5b6d9c;
+
+      /* Gradients */
+      --grad-hero: linear-gradient(135deg, #7af2ff 0%, #b69cff 36%, #ff77aa 70%, #ffaa75 100%);
+      --grad-cyan-violet: linear-gradient(135deg, #7af2ff 0%, #b69cff 100%);
+      --grad-violet-pink: linear-gradient(135deg, #b69cff 0%, #ff77aa 100%);
+      --grad-pink-orange: linear-gradient(135deg, #ff77aa 0%, #ffaa75 100%);
+      --grad-cyan-orange: linear-gradient(135deg, #7af2ff 0%, #34d399 52%, #ffaa75 100%);
+      --grad-btn-primary: linear-gradient(135deg, #00e5ff 0%, #8b5cf6 52%, #ff2d78 100%);
+      --grad-timeline: linear-gradient(180deg, #00e5ff 0%, #8b5cf6 34%, #ff2d78 68%, #ff7a2f 100%);
+      --grad-bar-1: linear-gradient(90deg, #00e5ff 0%, #8b5cf6 100%);
+      --grad-bar-2: linear-gradient(90deg, #8b5cf6 0%, #ff2d78 100%);
+      --grad-bar-3: linear-gradient(90deg, #ff2d78 0%, #ff7a2f 100%);
+      --grad-bar-4: linear-gradient(90deg, #00e5ff 0%, #34d399 55%, #ff7a2f 100%);
+
+      /* Coloured Glass Shadows */
+      --shadow-cyan: 0 20px 48px -14px rgba(0, 229, 255, 0.28), 0 0 22px rgba(0, 229, 255, 0.14);
+      --shadow-violet: 0 20px 48px -14px rgba(139, 92, 246, 0.32), 0 0 22px rgba(139, 92, 246, 0.16);
+      --shadow-pink: 0 20px 48px -14px rgba(255, 45, 120, 0.3), 0 0 22px rgba(255, 45, 120, 0.15);
+      --shadow-orange: 0 20px 48px -14px rgba(255, 122, 47, 0.3), 0 0 22px rgba(255, 122, 47, 0.15);
+      --shadow-hero-card: 0 24px 60px -12px rgba(6, 9, 24, 0.78), 0 0 32px rgba(139, 92, 246, 0.22);
+
+      /* Fonts */
+      --font-headline: 'Sora', system-ui, -apple-system, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-label: 'Space Mono', ui-monospace, SFMono-Regular, monospace;
+
+      /* Narrative Type Scale */
+      --display-size: clamp(2.5rem, 1.5rem + 4vw, 4.5rem);
+      --headline-size: clamp(1.85rem, 1.25rem + 2.1vw, 2.75rem);
+      --subhead-size: clamp(1.2rem, 1.05rem + 0.55vw, 1.45rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing Scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Radii */
+      --rounded: 0.5rem;
+      --rounded-lg: 1rem;
+      --rounded-xl: 1.35rem;
+      --rounded-full: 9999px;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 140ms;
+      --dur-short: 260ms;
+      --dur-long: 520ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+    }
+    body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-lg);
+      padding: var(--space-lg);
+      max-width: 1240px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    /* Drifting Ambient Gradient Blobs Backdrop */
+    .bg-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 0%, var(--background-elevated) 0%, var(--background) 72%);
+    }
+    .bg-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, var(--glass-highlight) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--glass-highlight) 1px, transparent 1px);
+      background-size: 4rem 4rem;
+      opacity: 0.45;
+      mask-image: radial-gradient(ellipse at 50% 30%, var(--on-accent-light) 10%, transparent 78%);
+    }
+    .blob-layer {
+      position: absolute;
+      inset: 0;
+      will-change: transform;
+    }
+    .blob {
+      position: absolute;
+      border-radius: var(--rounded-full);
+      filter: blur(84px);
+      opacity: 0.42;
+      will-change: transform;
+    }
+    .blob-violet {
+      width: 34rem;
+      height: 34rem;
+      top: -6rem;
+      left: -8rem;
+      background: radial-gradient(circle, var(--violet) 0%, transparent 70%);
+      animation: driftA 22s var(--ease-in-out) infinite alternate;
+    }
+    .blob-cyan {
+      width: 32rem;
+      height: 32rem;
+      top: 12%;
+      right: -8rem;
+      background: radial-gradient(circle, var(--cyan) 0%, transparent 72%);
+      opacity: 0.32;
+      animation: driftB 26s var(--ease-in-out) infinite alternate;
+    }
+    .blob-pink {
+      width: 30rem;
+      height: 30rem;
+      bottom: 14%;
+      left: 10%;
+      background: radial-gradient(circle, var(--pink) 0%, transparent 72%);
+      opacity: 0.32;
+      animation: driftC 24s var(--ease-in-out) infinite alternate;
+    }
+    .blob-orange {
+      width: 28rem;
+      height: 28rem;
+      bottom: -6rem;
+      right: 6%;
+      background: radial-gradient(circle, var(--orange) 0%, transparent 72%);
+      opacity: 0.32;
+      animation: driftD 20s var(--ease-in-out) infinite alternate;
+    }
+
+    @keyframes driftA {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(7vw, 6vh, 0) scale(1.12); }
+    }
+    @keyframes driftB {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-8vw, 8vh, 0) scale(1.08); }
+    }
+    @keyframes driftC {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(9vw, -6vh, 0) scale(1.15); }
+    }
+    @keyframes driftD {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-6vw, -8vh, 0) scale(1.1); }
+    }
+
+    /* Sticky Glass Navbar */
+    .glass-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--glass-bg-strong);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .nav-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: var(--space-sm) var(--space-lg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      text-decoration: none;
+      color: var(--on-surface);
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .nav-brand-badge {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded);
+      background: var(--cyan-tint);
+      border: 1px solid var(--cyan-border);
+      color: var(--cyan-bright);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      text-decoration: none;
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: color var(--dur-short) var(--ease-out),
+                  background-color var(--dur-short) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+    .nav-link:hover {
+      color: var(--on-surface);
+      background: var(--glass-highlight);
+    }
+    .nav-link.is-active {
+      color: var(--cyan-bright);
+      background: var(--cyan-tint);
+      box-shadow: inset 0 0 0 1px var(--cyan-border);
+    }
+    .nav-progress-track {
+      height: 3px;
+      width: 100%;
+      background: var(--outline-variant);
+      overflow: hidden;
+    }
+    .nav-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--grad-hero);
+      transform-origin: left center;
+      transition: width var(--dur-micro) linear;
+    }
+
+    /* Main Content Layer */
+    .app-shell {
+      position: relative;
+      z-index: 1;
+    }
+    .section-wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: var(--space-3xl) var(--space-lg);
+      position: relative;
+    }
+
+    /* Typography Helpers */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.85rem;
+      border-radius: var(--rounded-full);
+      margin-bottom: var(--space-md);
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+    }
+    .eyebrow-cyan { color: var(--cyan-bright); border-color: var(--cyan-border); background: var(--cyan-tint); }
+    .eyebrow-violet { color: var(--violet-bright); border-color: var(--violet-border); background: var(--violet-tint); }
+    .eyebrow-pink { color: var(--pink-bright); border-color: var(--pink-border); background: var(--pink-tint); }
+    .eyebrow-orange { color: var(--orange-bright); border-color: var(--orange-border); background: var(--orange-tint); }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.12;
+      margin: 0 0 var(--space-md);
+      color: var(--on-surface);
+    }
+    .grad-text {
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      -webkit-text-fill-color: transparent;
+    }
+    .grad-hero-text { background-image: var(--grad-hero); }
+    .grad-cyan-violet-text { background-image: var(--grad-cyan-violet); }
+    .grad-violet-pink-text { background-image: var(--grad-violet-pink); }
+    .grad-pink-orange-text { background-image: var(--grad-pink-orange); }
+    .grad-cyan-orange-text { background-image: var(--grad-cyan-orange); }
+
+    .section-lede {
+      max-width: 65ch;
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-xl);
+      font-size: var(--body-size);
+    }
+
+    /* Magnetic Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: center;
+    }
+    .btn-magnetic {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 46px;
+      padding: 0.75rem 1.45rem;
+      border-radius: var(--rounded-full);
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      will-change: transform;
+      transition: transform var(--dur-short) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out),
+                  background-color var(--dur-short) var(--ease-out),
+                  border-color var(--dur-short) var(--ease-out);
+    }
+    .btn-primary-glow {
+      background: var(--grad-cyan-violet);
+      color: var(--on-accent-dark);
+      box-shadow: var(--shadow-cyan);
+    }
+    .btn-primary-glow:hover {
+      box-shadow: 0 18px 50px -8px var(--cyan-glow), 0 0 28px var(--violet-glow);
+    }
+    .btn-neon-outline {
+      background: var(--glass-bg);
+      color: var(--on-surface);
+      border-color: var(--pink-border);
+      box-shadow: inset 0 0 18px var(--pink-tint);
+      backdrop-filter: blur(12px);
+    }
+    .btn-neon-outline:hover {
+      border-color: var(--pink);
+      box-shadow: var(--shadow-pink);
+    }
+    .btn-orange-glow {
+      background: var(--glass-bg);
+      color: var(--orange-bright);
+      border-color: var(--orange-border);
+      box-shadow: inset 0 0 14px var(--orange-tint);
+    }
+    .btn-orange-glow:hover {
+      border-color: var(--orange);
+      box-shadow: var(--shadow-orange);
+    }
+    .btn-sm {
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      font-size: 0.875rem;
+    }
+
+    /* Glassmorphism Cards with Section Color Identities */
+    .glass-card {
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: var(--rounded-xl);
+      border: 1px solid var(--glass-border);
+      padding: var(--space-lg);
+      transition: transform var(--dur-short) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out),
+                  border-color var(--dur-short) var(--ease-out);
+    }
+    .glass-cyan {
+      border-color: var(--cyan-border);
+      box-shadow: var(--shadow-cyan);
+    }
+    .glass-violet {
+      border-color: var(--violet-border);
+      box-shadow: var(--shadow-violet);
+    }
+    .glass-pink {
+      border-color: var(--pink-border);
+      box-shadow: var(--shadow-pink);
+    }
+    .glass-orange {
+      border-color: var(--orange-border);
+      box-shadow: var(--shadow-orange);
+    }
+
+    /* Hero Section with Floating 3D Mouse-Tilt Layered Cards */
+    .hero {
+      min-height: calc(100vh - 64px);
+      display: flex;
+      align-items: center;
+      position: relative;
+      padding: var(--space-2xl) var(--space-lg);
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: var(--space-2xl);
+      align-items: center;
+      width: 100%;
+    }
+    .hero-title {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.06;
+      margin: 0 0 var(--space-lg);
+    }
+    .hero-subtitle {
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      color: var(--on-surface-variant);
+      max-width: 58ch;
+      margin: 0 0 var(--space-xl);
+    }
+    .hero-meta-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+      padding-top: var(--space-lg);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .hero-meta-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface-variant);
+      display: block;
+      margin-bottom: var(--space-xs);
+    }
+    .hero-meta-val {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--on-surface);
+    }
+
+    /* 3D Layered Card Stage */
+    .hero-3d-stage {
+      perspective: 1200px;
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .hero-3d-rig {
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      min-height: 400px;
+      transform-style: preserve-3d;
+      transition: transform var(--dur-short) var(--ease-out);
+      will-change: transform;
+    }
+    .layer-card {
+      position: absolute;
+      border-radius: var(--rounded-xl);
+      padding: var(--space-lg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: var(--glass-bg-strong);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-hero-card);
+      transition: transform var(--dur-short) var(--ease-out);
+    }
+    .layer-card-back {
+      top: 0;
+      right: 0;
+      width: 82%;
+      border-color: var(--violet-border);
+      box-shadow: var(--shadow-violet);
+      transform: translate3d(0, 0, -40px) rotate(-2deg);
+    }
+    .layer-card-mid {
+      top: 95px;
+      left: 0;
+      width: 88%;
+      border-color: var(--cyan-border);
+      box-shadow: var(--shadow-cyan);
+      transform: translate3d(0, 0, 28px);
+    }
+    .layer-card-front {
+      bottom: 0;
+      right: 12px;
+      width: 78%;
+      border-color: var(--pink-border);
+      box-shadow: var(--shadow-pink);
+      transform: translate3d(0, 0, 70px) rotate(1.5deg);
+    }
+    .card-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: var(--space-xs);
+      display: block;
+    }
+    .card-stat {
+      font-family: var(--font-headline);
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: var(--space-xs);
+      font-variant-numeric: tabular-nums;
+    }
+    .card-caption {
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Section 1: Animated Counters, Progress Bars & Calculator */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin-bottom: var(--space-2xl);
+    }
+    .kpi-card {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .kpi-number {
+      font-family: var(--font-headline);
+      font-size: clamp(2rem, 1.5rem + 1.5vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+    }
+    .progress-track {
+      height: 10px;
+      width: 100%;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      overflow: hidden;
+      margin-top: var(--space-xs);
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: var(--rounded-full);
+      transition: width 1.1s var(--ease-out);
+    }
+    .fill-1 { background: var(--grad-bar-1); box-shadow: 0 0 14px var(--cyan-glow); }
+    .fill-2 { background: var(--grad-bar-2); box-shadow: 0 0 14px var(--violet-glow); }
+    .fill-3 { background: var(--grad-bar-3); box-shadow: 0 0 14px var(--pink-glow); }
+    .fill-4 { background: var(--grad-bar-4); box-shadow: 0 0 14px var(--orange-glow); }
+
+    /* Interactive Share Unit & Sinking Fund Estimator */
+    .calculator-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--on-surface);
+    }
+    .field-hint {
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+    }
+    .input-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 120px;
+      gap: var(--space-md);
+      align-items: center;
+    }
+    .styled-input, .styled-select {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.6rem 0.9rem;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+    }
+    .styled-select {
+      padding-right: 2.2rem;
+    }
+    .styled-range {
+      width: 100%;
+      accent-color: var(--cyan);
+      cursor: pointer;
+      min-height: 44px;
+    }
+    .calc-results-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .calc-tile {
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+    }
+    .calc-tile-val {
+      font-family: var(--font-headline);
+      font-size: 1.45rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--cyan-bright);
+      margin: var(--space-xs) 0;
+    }
+
+    /* Section 2: Animated Vertical Timeline with Glowing Multicolour Line */
+    .timeline-container {
+      position: relative;
+      padding-left: 3.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xl);
+    }
+    .timeline-spine-track {
+      position: absolute;
+      left: 1.15rem;
+      top: 0.75rem;
+      bottom: 0.75rem;
+      width: 4px;
+      border-radius: var(--rounded-full);
+      background: var(--outline-variant);
+      overflow: hidden;
+    }
+    .timeline-spine-glow {
+      width: 100%;
+      height: 15%;
+      background: var(--grad-timeline);
+      box-shadow: 0 0 18px var(--violet-glow), 0 0 28px var(--pink-glow);
+      border-radius: var(--rounded-full);
+      transition: height var(--dur-short) var(--ease-out);
+    }
+    .timeline-step {
+      position: relative;
+    }
+    .timeline-node {
+      position: absolute;
+      left: -3.25rem;
+      top: 1.35rem;
+      width: 2.35rem;
+      height: 2.35rem;
+      border-radius: var(--rounded-full);
+      background: var(--background);
+      border: 2px solid var(--violet);
+      box-shadow: 0 0 16px var(--violet-glow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-label);
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--on-surface);
+      z-index: 2;
+    }
+    .timeline-step[data-tone="cyan"] .timeline-node { border-color: var(--cyan); box-shadow: 0 0 16px var(--cyan-glow); color: var(--cyan-bright); }
+    .timeline-step[data-tone="violet"] .timeline-node { border-color: var(--violet); box-shadow: 0 0 16px var(--violet-glow); color: var(--violet-bright); }
+    .timeline-step[data-tone="pink"] .timeline-node { border-color: var(--pink); box-shadow: 0 0 16px var(--pink-glow); color: var(--pink-bright); }
+    .timeline-step[data-tone="orange"] .timeline-node { border-color: var(--orange); box-shadow: 0 0 16px var(--orange-glow); color: var(--orange-bright); }
+    .timeline-step-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-sm);
+    }
+    .timeline-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      padding: 2px 10px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--glass-border);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+    }
+    .timeline-bullets {
+      margin: var(--space-sm) 0 0;
+      padding-left: 1.25rem;
+      color: var(--on-surface-variant);
+    }
+    .timeline-bullets li + li { margin-top: var(--space-xs); }
+
+    /* Section 3: Interactive 3D Flip Cards */
+    .flip-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .flip-card {
+      perspective: 1200px;
+      min-height: 310px;
+      cursor: pointer;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      text-align: left;
+      width: 100%;
+      font: inherit;
+      color: inherit;
+    }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 310px;
+      transform-style: preserve-3d;
+      transition: transform 0.65s var(--ease-out);
+    }
+    .flip-card.is-flipped .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: var(--rounded-xl);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--pink-border);
+      box-shadow: var(--shadow-pink);
+    }
+    .flip-face-back {
+      transform: rotateY(180deg);
+      background: var(--glass-card-back);
+      border-color: var(--orange-border);
+      box-shadow: var(--shadow-orange);
+    }
+    .flip-card:hover .flip-face-front {
+      border-color: var(--pink);
+    }
+    .flip-hint {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--pink-bright);
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+    .flip-face-back .flip-hint {
+      color: var(--orange-bright);
+    }
+
+    /* Section 4: Interactive Daily & Statutory Compliance Planner */
+    .planner-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.35fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .role-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+    .role-pill {
+      min-height: 44px;
+      padding: 0.5rem 1rem;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--outline);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out),
+                  color var(--dur-micro) var(--ease-out),
+                  border-color var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .role-pill.is-active {
+      background: var(--cyan-tint);
+      color: var(--cyan-bright);
+      border-color: var(--cyan-border);
+      box-shadow: 0 0 18px var(--cyan-glow);
+    }
+    .planner-task-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .planner-item {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: start;
+      padding: var(--space-md);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+    }
+    .planner-item.is-done {
+      border-color: var(--positive-border);
+      background: var(--positive-tint);
+    }
+    .planner-check {
+      width: 24px;
+      height: 24px;
+      margin-top: 2px;
+      accent-color: var(--positive);
+      cursor: pointer;
+    }
+    .planner-slot-badge {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      padding: 2px 8px;
+      border-radius: var(--rounded);
+      background: var(--orange-tint);
+      border: 1px solid var(--orange-border);
+      color: var(--orange-bright);
+      white-space: nowrap;
+    }
+    .planner-form-row {
+      display: grid;
+      grid-template-columns: 140px minmax(0, 1fr) auto;
+      gap: var(--space-sm);
+      align-items: end;
+      margin-top: var(--space-md);
+    }
+    .inline-feedback {
+      font-size: 0.875rem;
+      margin-top: var(--space-sm);
+      min-height: 1.25rem;
+      color: var(--cyan-bright);
+    }
+
+    /* Section 5: Tribunal & Enforcement Parallax & Jurisdiction Grid */
+    .tribunal-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .jurisdiction-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .jurisdiction-chip {
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      font-size: 0.9rem;
+      color: var(--on-surface);
+    }
+    .jurisdiction-chip strong {
+      font-family: var(--font-label);
+      color: var(--orange-bright);
+      margin-right: var(--space-xs);
+    }
+
+    /* Section 6: Quiz-Style FAQ Accordion */
+    .quiz-progress-bar-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+    .accordion-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .quiz-item {
+      border-radius: var(--rounded-xl);
+      background: var(--glass-bg);
+      border: 1px solid var(--violet-border);
+      box-shadow: var(--shadow-violet);
+      overflow: hidden;
+    }
+    .quiz-trigger {
+      width: 100%;
+      min-height: 56px;
+      padding: var(--space-lg);
+      background: transparent;
+      border: 0;
+      color: var(--on-surface);
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.05rem;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      cursor: pointer;
+    }
+    .quiz-trigger:hover {
+      background: var(--glass-highlight);
+    }
+    .quiz-chevron {
+      flex-shrink: 0;
+      transition: transform var(--dur-short) var(--ease-out);
+      color: var(--violet-bright);
+    }
+    .quiz-item.is-open .quiz-chevron {
+      transform: rotate(180deg);
+    }
+    .quiz-panel {
+      display: none;
+      padding: 0 var(--space-lg) var(--space-lg);
+      border-top: 1px solid var(--outline-variant);
+    }
+    .quiz-item.is-open .quiz-panel {
+      display: block;
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-sm);
+      margin: var(--space-md) 0;
+    }
+    .quiz-opt-btn {
+      min-height: 44px;
+      padding: 0.65rem 0.9rem;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      text-align: left;
+      cursor: pointer;
+      transition: border-color var(--dur-micro) var(--ease-out),
+                  background-color var(--dur-micro) var(--ease-out);
+    }
+    .quiz-opt-btn:hover {
+      border-color: var(--cyan);
+      background: var(--surface-container-high);
+    }
+    .quiz-opt-btn.is-correct {
+      border-color: var(--positive);
+      background: var(--positive-tint);
+      color: var(--on-surface);
+    }
+    .quiz-opt-btn.is-wrong {
+      border-color: var(--error);
+      background: var(--error-tint);
+      color: var(--on-surface);
+    }
+    .quiz-answer-box {
+      margin-top: var(--space-md);
+      padding: var(--space-md);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-container-low);
+      border-left: 3px solid var(--cyan);
+      color: var(--on-surface-variant);
+      font-size: 0.95rem;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translate3d(0, 26px, 0);
+      transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* Source Footer */
+    .source-footer {
+      border-top: 1px solid var(--outline-variant);
+      background: var(--glass-bg-strong);
+      padding: var(--space-2xl) var(--space-lg);
+    }
+    .source-footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-lg);
+      color: var(--on-surface-variant);
+      font-size: 0.9rem;
+    }
+
+    /* Container Queries for Adaptive Cards */
+    .card-wrapper { container-type: inline-size; }
+    @container (max-width: 390px) {
+      .calc-results-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .calculator-panel,
+      .planner-layout,
+      .tribunal-split {
+        grid-template-columns: 1fr;
+      }
+      .hero-3d-stage {
+        min-height: 360px;
+      }
+      .planner-form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid { grid-template-columns: 1fr; }
+      .section-wrap { padding: var(--space-2xl) var(--space-md); }
+      .hero { padding: var(--space-xl) var(--space-md); min-height: auto; }
+      .hero-meta-strip { grid-template-columns: 1fr; gap: var(--space-sm); }
+      .hero-3d-stage { min-height: auto; }
+      .hero-3d-rig {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-md);
+        transform: none !important;
+      }
+      .layer-card-back, .layer-card-mid, .layer-card-front {
+        position: relative;
+        top: auto;
+        bottom: auto;
+        left: auto;
+        right: auto;
+        width: 100%;
+        transform: none;
+        padding: var(--space-md);
+      }
+      .timeline-container { padding-left: 2.6rem; }
+      .timeline-node { left: -2.6rem; width: 2rem; height: 2rem; font-size: 0.75rem; }
+      .timeline-spine-track { left: 0.85rem; }
+      .input-row { grid-template-columns: 1fr; }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Animated Drifting Blobs & Parallax Grid -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid-overlay"></div>
+    <div class="blob-layer" id="parallax-blobs">
+      <div class="blob blob-violet"></div>
+      <div class="blob blob-cyan"></div>
+      <div class="blob blob-pink"></div>
+      <div class="blob blob-orange"></div>
+    </div>
+  </div>
+
+  <!-- Sticky Glass Navbar -->
+  <nav class="glass-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span>Strata Management Ordinance, 2019</span>
+        <span class="nav-brand-badge">Cap. 76</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#metrics" class="nav-link">Metrics</a></li>
+        <li><a href="#lifecycle" class="nav-link">Lifecycle</a></li>
+        <li><a href="#mechanics" class="nav-link">Mechanics</a></li>
+        <li><a href="#planner" class="nav-link">Planner</a></li>
+        <li><a href="#tribunal" class="nav-link">Tribunal</a></li>
+        <li><a href="#quiz-faq" class="nav-link">Quiz FAQ</a></li>
+      </ul>
+    </div>
+    <div class="nav-progress-track" aria-hidden="true">
+      <div class="nav-progress-fill" id="scroll-progress-bar"></div>
+    </div>
+  </nav>
+
+  <main class="app-shell" id="top">
+    <!-- Full-Screen Hero Section -->
+    <header class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow eyebrow-cyan">Laws of Sarawak · Chapter 76</span>
+          <h1 class="hero-title">
+            <span class="grad-text grad-hero-text">Strata Governance,</span><br>
+            Rebuilt From First Sale to Subsidiary Title.
+          </h1>
+          <p class="hero-subtitle">
+            An interactive statutory guide to Sarawak’s <strong>Strata Management Ordinance, 2019</strong> — mapping every trust account, management handover, warrant of attachment, and RM 250,000 Tribunal remedy enacted under Chapter 76.
+          </p>
+          <div class="btn-row">
+            <a href="#lifecycle" class="btn-magnetic btn-primary-glow" data-magnetic>
+              <span>Explore Statutory Timeline</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#planner" class="btn-magnetic btn-neon-outline" data-magnetic>
+              <span>Open Daily Compliance Planner</span>
+            </a>
+          </div>
+          <div class="hero-meta-strip">
+            <div>
+              <span class="hero-meta-label">Passed by DUN</span>
+              <span class="hero-meta-val">4 November 2019</span>
+            </div>
+            <div>
+              <span class="hero-meta-label">Gazetted</span>
+              <span class="hero-meta-val">12 December 2019</span>
+            </div>
+            <div>
+              <span class="hero-meta-label">In Force (Swk. L.N. 48/2022)</span>
+              <span class="hero-meta-val">1 March 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating 3D Mouse-Tilt Layered Cards -->
+        <div class="hero-3d-stage" id="hero-tilt-stage" aria-label="Key statutory highlights">
+          <div class="hero-3d-rig" id="hero-3d-rig">
+            <div class="layer-card layer-card-back" data-depth="-35">
+              <span class="card-kicker" style="color: var(--violet-bright);">Part III · Section 5(7)</span>
+              <div class="card-stat grad-text grad-violet-pink-text">RM 500,000</div>
+              <p class="card-caption">Maximum fine (or 5 years’ imprisonment, or both) for selling a parcel before filing the strata subdivision plan.</p>
+            </div>
+            <div class="layer-card layer-card-mid" data-depth="25">
+              <span class="card-kicker" style="color: var(--cyan-bright);">Part IV &amp; V · Sinking Fund</span>
+              <div class="card-stat grad-text grad-cyan-violet-text">10% Minimum</div>
+              <p class="card-caption">Mandatory statutory contribution to the Sinking Fund relative to the Maintenance Charge, held strictly in trust.</p>
+            </div>
+            <div class="layer-card layer-card-front" data-depth="65">
+              <span class="card-kicker" style="color: var(--pink-bright);">Part IX · Section 95(1)</span>
+              <div class="card-stat grad-text grad-pink-orange-text">RM 250,000</div>
+              <p class="card-caption">Strata Management Tribunal award ceiling across 16 statutory claim heads, targeted within 60 days of hearing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Section 1: Cyan & Electric Violet Identity — Statutory Metrics & Share Unit Estimator -->
+    <section id="metrics" class="section-wrap" aria-labelledby="metrics-heading">
+      <div class="reveal-on-scroll">
+        <span class="eyebrow eyebrow-cyan">Section 01 · Statutory Thresholds &amp; Financial Rules</span>
+        <h2 id="metrics-heading" class="section-title">
+          <span class="grad-text grad-cyan-violet-text">Hard Statutory Caps, Quorums &amp; Deadlines</span>
+        </h2>
+        <p class="section-lede">
+          Every financial account, voting threshold, and late-payment charge under the Ordinance operates within strict numerical guardrails. Inspect the animated statutory benchmarks below and model your parcel’s proportionate levy.
+        </p>
+      </div>
+
+      <div class="kpi-grid">
+        <article class="glass-card glass-cyan kpi-card reveal-on-scroll">
+          <span class="card-kicker" style="color: var(--cyan-bright);">Comprehensive Resolution · s. 2</span>
+          <div class="kpi-number grad-text grad-cyan-violet-text"><span class="count-up" data-target="90" data-suffix="%">0%</span></div>
+          <p class="card-caption">Aggregate share units required on a poll within 60 days (after 30 days’ notice) to designate limited common property or terminate subdivision.</p>
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill fill-1" data-width="90%"></div></div>
+        </article>
+
+        <article class="glass-card glass-violet kpi-card reveal-on-scroll">
+          <span class="card-kicker" style="color: var(--violet-bright);">Special Resolution · s. 2</span>
+          <div class="kpi-number grad-text grad-violet-pink-text"><span class="count-up" data-target="75" data-suffix="%">0%</span></div>
+          <p class="card-caption">At least three-quarters of valid votes cast (21 days’ notice) required to amend by-laws, vary MC names, or direct extra insurances.</p>
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill fill-2" data-width="75%"></div></div>
+        </article>
+
+        <article class="glass-card glass-cyan kpi-card reveal-on-scroll">
+          <span class="card-kicker" style="color: var(--cyan-bright);">Tribunal Award Target · s. 106(1)</span>
+          <div class="kpi-number grad-text grad-cyan-orange-text"><span class="count-up" data-target="60" data-suffix=" Days">0 Days</span></div>
+          <p class="card-caption">Target window from the first day of hearing for the 3-member Tribunal panel to deliver reasoned, binding awards.</p>
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill fill-4" data-width="60%"></div></div>
+        </article>
+
+        <article class="glass-card glass-violet kpi-card reveal-on-scroll">
+          <span class="card-kicker" style="color: var(--pink-bright);">Late Payment Interest Cap · ss. 11, 23, 42, 49</span>
+          <div class="kpi-number grad-text grad-pink-orange-text"><span class="count-up" data-target="10" data-suffix="% p.a.">0% p.a.</span></div>
+          <p class="card-caption">Maximum annual interest chargeable on unpaid maintenance charges or sinking fund contributions past the 14-day payment period.</p>
+          <div class="progress-track" aria-hidden="true"><div class="progress-fill fill-3" data-width="50%"></div></div>
+        </article>
+      </div>
+
+      <!-- Interactive Share Unit & Sinking Fund Estimator -->
+      <div class="glass-card glass-cyan card-wrapper reveal-on-scroll">
+        <div class="calculator-panel">
+          <div>
+            <span class="card-kicker" style="color: var(--cyan-bright);">Interactive Statutory Formula · ss. 11, 23, 42, 50 &amp; 54</span>
+            <h3 class="section-title" style="font-size: var(--subhead-size); margin-bottom: var(--space-sm);">
+              Share Unit &amp; Sinking Fund Proportion Modeller
+            </h3>
+            <p class="field-hint" style="margin-bottom: var(--space-lg);">
+              Under sections 11(3)–(4), 23(3)–(4), 42(2)–(3), 50(3), and 54, maintenance charges are apportioned by share units (or allocated/provisional share units), and the sinking fund contribution is at least 10% of the maintenance charge.
+            </p>
+
+            <div class="field-group">
+              <label class="field-label" for="input-parcel-su">Parcel Share Units (or Allocated Share Units)</label>
+              <div class="input-row">
+                <input type="range" id="slider-parcel-su" class="styled-range" min="1" max="500" value="120" oninput="syncSuFromSlider(this.value)">
+                <input type="number" id="input-parcel-su" class="styled-input" min="1" max="10000" value="120" oninput="syncSuFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="input-agg-su">Aggregate Share Units of Development / LCP</label>
+              <div class="input-row">
+                <input type="range" id="slider-agg-su" class="styled-range" min="100" max="50000" step="50" value="10000" oninput="syncAggFromSlider(this.value)">
+                <input type="number" id="input-agg-su" class="styled-input" min="10" max="1000000" value="10000" oninput="syncAggFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="input-total-exp">Monthly Common Expenditure Pool (RM)</label>
+              <div class="input-row">
+                <input type="range" id="slider-total-exp" class="styled-range" min="1000" max="200000" step="500" value="25000" oninput="syncExpFromSlider(this.value)">
+                <input type="number" id="input-total-exp" class="styled-input" min="100" max="5000000" value="25000" oninput="syncExpFromNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="select-sf-rate">Sinking Fund Percentage (Statutory Minimum 10%)</label>
+              <select id="select-sf-rate" class="styled-select" onchange="recalcStatutoryLevy()">
+                <option value="10">10% — Statutory Floor (Developer Period / Default)</option>
+                <option value="15">15% — Enhanced General Meeting Determination</option>
+                <option value="20">20% — Enhanced Capital Reserve Determination</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <div class="calc-results-grid">
+              <div class="calc-tile">
+                <span class="hero-meta-label">Proportion of Aggregate</span>
+                <div class="calc-tile-val" id="out-share-pct">1.20%</div>
+                <span class="field-hint">Liability share under ss. 31(2), 54 &amp; 70(2)</span>
+              </div>
+              <div class="calc-tile">
+                <span class="hero-meta-label">Monthly Maintenance Charge</span>
+                <div class="calc-tile-val" id="out-maint-rm">RM 300.00</div>
+                <span class="field-hint">Deposited into Maintenance Account</span>
+              </div>
+              <div class="calc-tile">
+                <span class="hero-meta-label">Monthly Sinking Fund</span>
+                <div class="calc-tile-val" id="out-sf-rm" style="color: var(--violet-bright);">RM 30.00</div>
+                <span class="field-hint">Capital expenditure reserve only</span>
+              </div>
+              <div class="calc-tile">
+                <span class="hero-meta-label">Total Monthly Due</span>
+                <div class="calc-tile-val" id="out-total-rm" style="color: var(--pink-bright);">RM 330.00</div>
+                <span class="field-hint">Due within 14 days of written notice</span>
+              </div>
+            </div>
+            <div class="calc-tile" style="margin-top: var(--space-md); border-color: var(--cyan-border);">
+              <span class="hero-meta-label">Statutory Compounding &amp; Arrears Warning</span>
+              <p class="card-caption" id="out-arrears-note" style="color: var(--on-surface);">
+                If unpaid past 14 days, maximum statutory interest of 10% p.a. adds up to RM 33.00 per year (approx. RM 0.09/day), and unpaid sums form a first charge on the parcel (ss. 32(4), 71(4)).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Electric Violet & Hot Pink Identity — Animated Vertical Timeline -->
+    <section id="lifecycle" class="section-wrap" aria-labelledby="lifecycle-heading">
+      <div class="reveal-on-scroll">
+        <span class="eyebrow eyebrow-violet">Section 02 · Parts III, IV &amp; V Lifecycle</span>
+        <h2 id="lifecycle-heading" class="section-title">
+          <span class="grad-text grad-violet-pink-text">The Five-Stage Strata Governance Journey</span>
+        </h2>
+        <p class="section-lede">
+          Responsibility for Sarawak strata developments transfers sequentially through statute-defined periods. Scroll down to illuminate the glowing timeline and inspect each transition’s mandatory deadlines.
+        </p>
+      </div>
+
+      <div class="timeline-container" id="timeline-root">
+        <div class="timeline-spine-track" aria-hidden="true">
+          <div class="timeline-spine-glow" id="timeline-glow-bar"></div>
+        </div>
+
+        <article class="timeline-step glass-card glass-cyan reveal-on-scroll" data-tone="cyan">
+          <div class="timeline-node">01</div>
+          <div class="timeline-step-header">
+            <h3 style="margin: 0; font-family: var(--font-headline); font-size: var(--subhead-size);">Pre-Sale Strata Subdivision Filing</h3>
+            <span class="timeline-tag">Part III · Sections 4–5</span>
+          </div>
+          <p class="card-caption" style="color: var(--on-surface);">
+            Before selling any parcel or proposed parcel, a developer must file the strata subdivision plan (index, storey, delineation plans, schedule of parcels, and land surveyor + architect/engineer certificates) with the Commissioner of Buildings.
+          </p>
+          <ul class="timeline-bullets">
+            <li>Plan must be conspicuously exhibited at every sales office and branch office (s. 5(6)).</li>
+            <li>Phased developments require proposed quantum of provisional share units for provisional blocks (s. 5(1)(b)).</li>
+            <li>Non-compliance carries up to RM 500,000 fine or 5 years’ imprisonment, or both (s. 5(7)).</li>
+          </ul>
+        </article>
+
+        <article class="timeline-step glass-card glass-violet reveal-on-scroll" data-tone="violet">
+          <div class="timeline-node">02</div>
+          <div class="timeline-step-header">
+            <h3 style="margin: 0; font-family: var(--font-headline); font-size: var(--subhead-size);">Developer’s Management Period</h3>
+            <span class="timeline-tag">Part IV, Ch. 2 · Sections 6–15</span>
+          </div>
+          <p class="card-caption" style="color: var(--on-surface);">
+            Runs from issuance of the Occupation Permit until 1 month after the establishment of the Joint Management Body (JMB), unless extended by the Commissioner.
+          </p>
+          <ul class="timeline-bullets">
+            <li>Open dedicated Maintenance Account &amp; Sinking Fund Account within 14 days of Occupation Permit (or commencement) and before collecting any monies (ss. 9, 10, 12).</li>
+            <li>Set aside an administration office on common property; developer receives zero remuneration and cannot sign contracts extending past this period (s. 8(3)).</li>
+            <li>Developer pays charges on unsold parcels and hands over all balances, assets, plans, warranties, and audited accounts (or audited within 3 months) before period expiry (ss. 11, 14).</li>
+          </ul>
+        </article>
+
+        <article class="timeline-step glass-card glass-pink reveal-on-scroll" data-tone="pink">
+          <div class="timeline-node">03</div>
+          <div class="timeline-step-header">
+            <h3 style="margin: 0; font-family: var(--font-headline); font-size: var(--subhead-size);">Joint Management Body (JMB)</h3>
+            <span class="timeline-tag">Part IV, Ch. 3 · Sections 16–26</span>
+          </div>
+          <p class="card-caption" style="color: var(--on-surface);">
+            A body corporate comprising the developer and all purchasers, established upon convening the first AGM within 12 months of first delivery of vacant possession (or commencement if Occupation Permit preceded it).
+          </p>
+          <ul class="timeline-bullets">
+            <li>Developer gives at least 21 days’ written notice of the first AGM and tables a 12-month budget (Second Schedule).</li>
+            <li>JMB registers its name with the Commissioner within 30 days (s. 18(1)) and cannot enter management contracts exceeding 12 months (s. 19(2)).</li>
+            <li>Developer counts as 1 person for quorum, votes for unsold parcels, but cannot nominate any candidate for Joint Management Committee election for unsold parcels (s. 20(2)(f)–(h)).</li>
+          </ul>
+        </article>
+
+        <article class="timeline-step glass-card glass-orange reveal-on-scroll" data-tone="orange">
+          <div class="timeline-node">04</div>
+          <div class="timeline-step-header">
+            <h3 style="margin: 0; font-family: var(--font-headline); font-size: var(--subhead-size);">Preliminary Management Period (MC Exists)</h3>
+            <span class="timeline-tag">Part V, Ch. 2 · Sections 36–45</span>
+          </div>
+          <p class="card-caption" style="color: var(--on-surface);">
+            Applies if the Management Corporation (MC) comes into existence under Cap. 75/2019 before a JMB is formed. Developer manages from vacant possession until 1 month after the MC’s first AGM.
+          </p>
+          <ul class="timeline-bullets">
+            <li>Developer holds monies in trust and is strictly barred from borrowing monies, giving securities, or signing contracts past the preliminary period (s. 39(1)).</li>
+            <li>Developer convenes the MC’s first AGM within 1 month after the initial period (when non-developer subsidiary proprietors hold at least 25% of aggregate share units, ss. 36(2), 47(1)).</li>
+            <li>Where a JMB already existed, the JMB transfers balances/assets within 1 month of the MC’s first AGM and dissolves at 3 months (s. 25).</li>
+          </ul>
+        </article>
+
+        <article class="timeline-step glass-card glass-violet reveal-on-scroll" data-tone="violet">
+          <div class="timeline-node">05</div>
+          <div class="timeline-step-header">
+            <h3 style="margin: 0; font-family: var(--font-headline); font-size: var(--subhead-size);">Management Corporation &amp; Subsidiary MC</h3>
+            <span class="timeline-tag">Part V, Ch. 3–4 · Sections 46–62</span>
+          </div>
+          <p class="card-caption" style="color: var(--on-surface);">
+            Full self-governance by subsidiary proprietors through an elected Management Committee (up to 14 natural persons), with optional Subsidiary Management Corporations for Limited Common Property.
+          </p>
+          <ul class="timeline-bullets">
+            <li>Committee members serve max 3 consecutive terms; Chairman, Secretary, and Treasurer max 2 consecutive terms unless varied by special resolution (Fourth Schedule, para. 2).</li>
+            <li>Subsequent AGMs must be held annually with no more than 15 months between meetings (Fourth Schedule, para. 11(2)).</li>
+            <li>By comprehensive resolution (90% share units), an MC can designate Limited Common Property for distinct residential, non-residential, or detached-building interests and form a Subsidiary MC (s. 52).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Hot Pink & Sunset Orange Identity — Interactive 3D Flip Cards -->
+    <section id="mechanics" class="section-wrap" aria-labelledby="mechanics-heading">
+      <div class="reveal-on-scroll">
+        <span class="eyebrow eyebrow-pink">Section 03 · Core Legal Mechanics</span>
+        <h2 id="mechanics-heading" class="section-title">
+          <span class="grad-text grad-pink-orange-text">Tap to Reveal Statutory Powers &amp; Protections</span>
+        </h2>
+        <p class="section-lede">
+          Select any 3D card below to flip it and inspect the exact legal rules, trust protections, recovery remedies, and evidential presumptions encoded in the Ordinance.
+        </p>
+      </div>
+
+      <div class="flip-grid">
+        <button type="button" class="flip-card reveal-on-scroll" aria-pressed="false" onclick="toggleFlipCard(this)">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-face-front">
+              <span>
+                <span class="card-kicker" style="color: var(--pink-bright);">Parts IV &amp; V · Trust Rules</span>
+                <h3 style="font-family: var(--font-headline); font-size: 1.35rem; margin: 0 0 var(--space-sm);">Ring-Fenced Trust Accounts</h3>
+                <p class="card-caption">Why maintenance and sinking fund monies never become the developer’s corporate assets—even in liquidation.</p>
+              </span>
+              <span class="flip-hint">Click to flip card →</span>
+            </span>
+            <span class="flip-face flip-face-back">
+              <span>
+                <span class="card-kicker" style="color: var(--orange-bright);">Sections 9, 10, 34, 35, 73 &amp; 75</span>
+                <p style="margin: 0; font-size: 0.94rem; color: var(--on-surface);">
+                  All monies in Maintenance and Sinking Fund accounts are held in trust for purchasers and never form part of developer property; on insolvency they vest in the liquidator/receiver solely for statutory purposes. Receipts must be banked within <strong>7 working days</strong>, and balances over <strong>RM 10,000</strong> not immediately needed must earn income in a bank/financial institution deposit account.
+                </p>
+              </span>
+              <span class="flip-hint">← Flip back</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal-on-scroll" aria-pressed="false" onclick="toggleFlipCard(this)">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-face-front">
+              <span>
+                <span class="card-kicker" style="color: var(--pink-bright);">Sections 33 &amp; 72 · Eighth Schedule</span>
+                <h3 style="font-family: var(--font-headline); font-size: 1.35rem; margin: 0 0 var(--space-sm);">Warrant of Attachment (Form A &amp; B)</h3>
+                <p class="card-caption">How unpaid charges can be recovered directly against movable property without waiting for full civil litigation.</p>
+              </span>
+              <span class="flip-hint">Click to flip card →</span>
+            </span>
+            <span class="flip-face flip-face-back">
+              <span>
+                <span class="card-kicker" style="color: var(--orange-bright);">8 a.m. – 6 p.m. Execution Window</span>
+                <p style="margin: 0; font-size: 0.94rem; color: var(--on-surface);">
+                  After a 14-day written demand, the Commissioner may issue a Form A Warrant of Attachment on sworn application. Executed in the Commissioner’s or officer’s presence, forcible entry is allowed between <strong>8 a.m. and 6 p.m.</strong> A Form B inventory is served immediately; unless paid within <strong>14 days</strong>, attached items are sold by licensed auctioneer or estate-agent tender. Tenants who pay to avoid attachment may deduct the sum from rent.
+                </p>
+              </span>
+              <span class="flip-hint">← Flip back</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal-on-scroll" aria-pressed="false" onclick="toggleFlipCard(this)">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-face-front">
+              <span>
+                <span class="card-kicker" style="color: var(--pink-bright);">Part VI · Sections 76–80</span>
+                <h3 style="font-family: var(--font-headline); font-size: 1.35rem; margin: 0 0 var(--space-sm);">Independent Property Manager</h3>
+                <p class="card-caption">When the Commissioner steps in to appoint a registered property manager or bonded managing agent.</p>
+              </span>
+              <span class="flip-hint">Click to flip card →</span>
+            </span>
+            <span class="flip-face flip-face-back">
+              <span>
+                <span class="card-kicker" style="color: var(--orange-bright);">5% Material Interest Exclusion</span>
+                <p style="margin: 0; font-size: 0.94rem; color: var(--on-surface);">
+                  Triggered if fewer than 3 eligible candidates accept election at a first AGM or management is unsatisfactory after inquiry. Appointees must have no professional or pecuniary interest (no ≥<strong>5%</strong> aggregate share unit holding by self or family). Managing agents must lodge a bank/insurer <strong>bond</strong>. Crucially, appointment does <strong>not</strong> relieve the developer of defects liability obligations (s. 79).
+                </p>
+              </span>
+              <span class="flip-hint">← Flip back</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal-on-scroll" aria-pressed="false" onclick="toggleFlipCard(this)">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-face-front">
+              <span>
+                <span class="card-kicker" style="color: var(--pink-bright);">Part VII · Section 81</span>
+                <h3 style="font-family: var(--font-headline); font-size: 1.35rem; margin: 0 0 var(--space-sm);">Defects Rectification Deposit</h3>
+                <p class="card-caption">Security required from developers upon Occupation Permit issuance to fix common property defects.</p>
+              </span>
+              <span class="flip-hint">Click to flip card →</span>
+            </span>
+            <span class="flip-face flip-face-back">
+              <span>
+                <span class="card-kicker" style="color: var(--orange-bright);">Cash or Bank Guarantee</span>
+                <p style="margin: 0; font-size: 0.94rem; color: var(--on-surface);">
+                  The Commissioner may require a cash deposit or bank guarantee upon issuance of the Occupation Permit to rectify common property defects. If insufficient, the developer must top up within <strong>14 days</strong>. Unexpended funds are refunded when the defect liability period expires. Non-compliance penalty: fine up to RM 5,000 plus RM 50/day continuing.
+                </p>
+              </span>
+              <span class="flip-hint">← Flip back</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal-on-scroll" aria-pressed="false" onclick="toggleFlipCard(this)">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-face-front">
+              <span>
+                <span class="card-kicker" style="color: var(--pink-bright);">Part VIII · Sections 82–89</span>
+                <h3 style="font-family: var(--font-headline); font-size: 1.35rem; margin: 0 0 var(--space-sm);">Mandatory Damage Insurance</h3>
+                <p class="card-caption">Reinstatement valuation rules, Sub-MC cost apportionment, and the land parcel exception.</p>
+              </span>
+              <span class="flip-hint">Click to flip card →</span>
+            </span>
+            <span class="flip-face flip-face-back">
+              <span>
+                <span class="card-kicker" style="color: var(--orange-bright);">3-Year Reinstatement Valuation</span>
+                <p style="margin: 0; font-size: 0.94rem; color: var(--on-surface);">
+                  Buildings must carry a damage policy (fire, lightning, explosion, burst water tanks/pipes, windstorms) for at least reinstatement value, valued by a registered valuer at least once every <strong>3 years</strong> (s. 83). All insurer payouts must immediately rebuild/restore the building (s. 89). Exception: <strong>land parcel</strong> proprietors insure their own buildings (s. 86).
+                </p>
+              </span>
+              <span class="flip-hint">← Flip back</span>
+            </span>
+          </span>
+        </button>
+
+        <button type="button" class="flip-card reveal-on-scroll" aria-pressed="false" onclick="toggleFlipCard(this)">
+          <span class="flip-card-inner">
+            <span class="flip-face flip-face-front">
+              <span>
+                <span class="card-kicker" style="color: var(--pink-bright);">Part XI &amp; Fifth Schedule · ss. 129 &amp; 30/63</span>
+                <h3 style="font-family: var(--font-headline); font-size: 1.35rem; margin: 0 0 var(--space-sm);">Inter-Floor Leakage &amp; By-Laws</h3>
+                <p class="card-caption">Statutory presumption for ceiling dampness and the RM 200 cap on by-law breach fines.</p>
+              </span>
+              <span class="flip-hint">Click to flip card →</span>
+            </span>
+            <span class="flip-face flip-face-back">
+              <span>
+                <span class="card-kicker" style="color: var(--orange-bright);">Section 129 &amp; Fifth Schedule</span>
+                <p style="margin: 0; font-size: 0.94rem; color: var(--on-surface);">
+                  Dampness, moisture, or water penetration on a ceiling below an upper parcel or common property is <strong>presumed</strong> in court or Tribunal proceedings to originate from a defect in the upper parcel/common property unless proved otherwise (s. 129). By-laws may regulate 9 areas (pets, parking, refuse, short-term conduct, etc.) and impose fines not exceeding <strong>RM 200</strong>, but cannot restrict parcel transfers or leases (s. 63(4)).
+                </p>
+              </span>
+              <span class="flip-hint">← Flip back</span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Section 4: Cyan & Sunset Orange Identity — Interactive Daily & Statutory Compliance Planner -->
+    <section id="planner" class="section-wrap" aria-labelledby="planner-heading">
+      <div class="reveal-on-scroll">
+        <span class="eyebrow eyebrow-orange">Section 04 · Interactive Daily Compliance Planner</span>
+        <h2 id="planner-heading" class="section-title">
+          <span class="grad-text grad-cyan-orange-text">Daily Operations &amp; Statutory Deadline Planner</span>
+        </h2>
+        <p class="section-lede">
+          Organise today’s strata administration tasks according to your statutory role. Tick off statutory routines grounded in Cap. 76, add custom daily time-blocked actions, and save or export your compliance log.
+        </p>
+      </div>
+
+      <div class="glass-card glass-orange reveal-on-scroll">
+        <div class="planner-layout">
+          <div>
+            <span class="card-kicker" style="color: var(--cyan-bright);">1. Select Your Statutory Role</span>
+            <div class="role-pills" id="role-pills" role="group" aria-label="Select strata role">
+              <button type="button" class="role-pill is-active" data-role="developer" onclick="selectPlannerRole('developer')">Developer</button>
+              <button type="button" class="role-pill" data-role="jmc" onclick="selectPlannerRole('jmc')">JMB / JMC</button>
+              <button type="button" class="role-pill" data-role="mc" onclick="selectPlannerRole('mc')">MC / Sub-MC</button>
+              <button type="button" class="role-pill" data-role="owner" onclick="selectPlannerRole('owner')">Parcel Owner</button>
+            </div>
+
+            <div class="calc-tile" style="border-color: var(--cyan-border); margin-bottom: var(--space-md);">
+              <span class="hero-meta-label">Today’s Completion Progress</span>
+              <div style="display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-sm);">
+                <div class="calc-tile-val" id="planner-progress-text">0 / 0 Done</div>
+                <span class="field-hint" id="planner-progress-pct">0%</span>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <div class="progress-fill fill-4" id="planner-progress-bar" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="calc-tile" style="border-color: var(--orange-border);">
+              <span class="card-kicker" style="color: var(--orange-bright);">2. Add Action to Today’s Schedule</span>
+              <div class="planner-form-row">
+                <div class="field-group" style="margin-bottom: 0;">
+                  <label class="field-label" for="planner-slot">Time Slot</label>
+                  <select id="planner-slot" class="styled-select">
+                    <option value="09:00">09:00 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="14:00">02:00 PM</option>
+                    <option value="16:30">04:30 PM</option>
+                  </select>
+                </div>
+                <div class="field-group" style="margin-bottom: 0;">
+                  <label class="field-label" for="planner-custom-text">Compliance Task</label>
+                  <input type="text" id="planner-custom-text" class="styled-input" placeholder="e.g. Display MC meeting minutes (21-day rule)" maxlength="120">
+                </div>
+                <button type="button" class="btn-magnetic btn-primary-glow btn-sm" onclick="addCustomPlannerTask()" data-magnetic>Add</button>
+              </div>
+              <div class="inline-feedback" id="planner-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="btn-row" style="margin-top: var(--space-md);">
+              <button type="button" class="btn-magnetic btn-orange-glow btn-sm" onclick="exportPlannerCsv()" data-magnetic>Export Plan (CSV)</button>
+              <button type="button" class="btn-magnetic btn-neon-outline btn-sm" id="planner-reset-btn" onclick="resetPlannerProgress(this)">Reset Checklist</button>
+            </div>
+          </div>
+
+          <div>
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm);">
+              <span class="card-kicker" style="color: var(--orange-bright); margin-bottom: 0;" id="planner-role-heading">Developer Statutory Duties &amp; Daily Schedule</span>
+              <span class="timeline-tag" id="planner-role-ref">Sections 5, 8–14 &amp; 34–35</span>
+            </div>
+            <div class="planner-task-list" id="planner-task-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Sunset Orange & Hot Pink Identity — Strata Management Tribunal & Enforcement -->
+    <section id="tribunal" class="section-wrap" aria-labelledby="tribunal-heading">
+      <div class="reveal-on-scroll">
+        <span class="eyebrow eyebrow-pink">Section 05 · Parts IX &amp; X Enforcement</span>
+        <h2 id="tribunal-heading" class="section-title">
+          <span class="grad-text grad-pink-orange-text">Strata Management Tribunal &amp; Enforcement Powers</span>
+        </h2>
+        <p class="section-lede">
+          Disputes up to RM 250,000 bypass slow civil dockets through a specialist 3-member Tribunal panel, backed by criminal penalties and police-grade investigative powers under Part X.
+        </p>
+      </div>
+
+      <div class="tribunal-split">
+        <div data-parallax-speed="0.04">
+          <div class="glass-card glass-pink reveal-on-scroll">
+            <span class="card-kicker" style="color: var(--pink-bright);">Part IX Rules · Sections 92–111</span>
+            <h3 style="font-family: var(--font-headline); font-size: var(--subhead-size); margin: 0 0 var(--space-md);">How Tribunal Hearings Work</h3>
+            <ul class="timeline-bullets" style="color: var(--on-surface-variant);">
+              <li><strong style="color: var(--on-surface);">Composition (s. 92, 99):</strong> Chairman, Deputy Chairman (qualified under Advocates Ordinance Cap. 110), and 5–20 property-industry members; minimum 3-member panel per sitting.</li>
+              <li><strong style="color: var(--on-surface);">No Limitation Bar (s. 95(2)):</strong> The Limitation Ordinance [Cap. 49] does not apply to Tribunal proceedings.</li>
+              <li><strong style="color: var(--on-surface);">No Advocates by Default (s. 100):</strong> Parties appear in person; legal representation is barred unless complex law AND severe financial hardship apply.</li>
+              <li><strong style="color: var(--on-surface);">Public &amp; Flexible Evidence (ss. 101, 103):</strong> Open to the public; Tribunal may inspect sites, appoint experts, and is not bound by Evidence Act 1950 rules.</li>
+              <li><strong style="color: var(--on-surface);">Binding Award &amp; Penalty (ss. 106, 109, 111):</strong> Target 60 days; interest up to 8% p.a. Failing to comply is a criminal offence: up to RM 250,000 fine or 3 years’ jail + RM 5,000/day.</li>
+            </ul>
+
+            <div style="margin-top: var(--space-lg); padding-top: var(--space-md); border-top: 1px solid var(--outline-variant);">
+              <span class="card-kicker" style="color: var(--orange-bright);">Part X Enforcement · Sections 113–128</span>
+              <p class="card-caption" style="color: var(--on-surface-variant);">
+                The Commissioner and authorised officers hold police investigation powers under the Criminal Procedure Code [Act 593] (s. 113(5)), may seize or seal records, demand passwords/decryption keys for computerised data (s. 117), arrest without warrant (s. 116), and compound offences up to <strong>50% of the maximum fine</strong> (s. 124). Informers’ identities are protected (s. 127).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div data-parallax-speed="-0.03">
+          <div class="glass-card glass-orange reveal-on-scroll">
+            <span class="card-kicker" style="color: var(--orange-bright);">Ninth Schedule · Part I (16 Jurisdictions)</span>
+            <h3 style="font-family: var(--font-headline); font-size: var(--subhead-size); margin: 0 0 var(--space-sm);">Filterable Tribunal Jurisdiction Explorer</h3>
+            <div class="role-pills" id="jurisdiction-filters" role="group" aria-label="Filter Tribunal claims">
+              <button type="button" class="role-pill is-active" onclick="filterJurisdiction('all', this)">All 16 Claims</button>
+              <button type="button" class="role-pill" onclick="filterJurisdiction('money', this)">Charges &amp; Insurance</button>
+              <button type="button" class="role-pill" onclick="filterJurisdiction('governance', this)">Meetings &amp; By-Laws</button>
+              <button type="button" class="role-pill" onclick="filterJurisdiction('defects', this)">Duties &amp; Defects</button>
+            </div>
+            <div class="jurisdiction-list" id="jurisdiction-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Electric Violet & Cyan Identity — Quiz-Style FAQ Accordion -->
+    <section id="quiz-faq" class="section-wrap" aria-labelledby="quiz-heading">
+      <div class="reveal-on-scroll">
+        <span class="eyebrow eyebrow-violet">Section 06 · Interactive Quiz-Style FAQ</span>
+        <h2 id="quiz-heading" class="section-title">
+          <span class="grad-text grad-cyan-violet-text">Test Your Mastery of Chapter 76</span>
+        </h2>
+        <p class="section-lede">
+          Expand any scenario below, choose your statutory answer first, and reveal the exact Ordinance rule and section reference. Your score saves automatically across sessions.
+        </p>
+      </div>
+
+      <div class="glass-card glass-violet reveal-on-scroll" style="margin-bottom: var(--space-lg);">
+        <div class="quiz-progress-bar-wrap">
+          <div>
+            <span class="hero-meta-label">Statutory Quiz Score</span>
+            <div class="calc-tile-val" id="quiz-score-readout" style="margin: 0; color: var(--violet-bright);">0 / 8 Answered Correctly</div>
+          </div>
+          <button type="button" class="btn-magnetic btn-neon-outline btn-sm" id="quiz-reset-btn" onclick="resetQuizScores(this)">Reset Quiz</button>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill fill-2" id="quiz-progress-bar" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div class="accordion-stack" id="quiz-accordion"></div>
+    </section>
+  </main>
+
+  <footer class="source-footer">
+    <div class="source-footer-inner">
+      <div>
+        <strong style="color: var(--on-surface); font-family: var(--font-headline);">Statutory Source Basis</strong><br>
+        Grounded strictly in the <em>Laws of Sarawak, Chapter 76 — Strata Management Ordinance, 2019</em> (Passed 4 November 2019; Assented 28 November 2019; Gazetted 12 December 2019; In force 1 March 2022 via Swk. L.N. 48/2022), Parts I–XII and First to Ninth Schedules.
+      </div>
+      <div>
+        <span class="hero-meta-label">Cross-Referenced Ordinances</span>
+        <span>Strata (Subsidiary Titles) Ordinance, 2019 [Cap. 75/2019] · Buildings Ordinance, 1994 [Cap. 8] · Land Code [Cap. 81]</span>
+      </div>
+    </div>
+  </footer>
+
+  <api-shim></api-shim>
+  <script>
+    /* --- Grounded Statutory Datasets (Template Literals Only) --- */
+    const PLANNER_TASKS_BY_ROLE = {
+      developer: {
+        heading: `Developer Statutory Duties & Daily Schedule`,
+        ref: `Sections 5, 8–14, 27, 34–35 & First Schedule`,
+        tasks: [
+          { id: `dev-1`, slot: `09:00`, title: `Verify strata subdivision plan & schedule of parcels are visibly exhibited at every sales office (s. 5(6))`, rule: `Up to RM 500,000 fine or 5 years' jail for non-compliance` },
+          { id: `dev-2`, slot: `10:30`, title: `Bank all collected maintenance & sinking fund monies into separate trust accounts within 7 working days (ss. 9(3), 10(3), 35)`, rule: `Monies held in trust for purchasers, not developer property` },
+          { id: `dev-3`, slot: `13:30`, title: `Settle developer's own charges & 10% sinking fund on unsold parcels within 14 days of first purchaser notice (s. 11(2), (6))`, rule: `10% p.a. daily interest + up to RM 20,000 fine & RM 5,000/day` },
+          { id: `dev-4`, slot: `15:00`, title: `Place balances exceeding RM 10,000 not needed immediately into an income-bearing bank deposit account (s. 34)`, rule: `Mandatory fiduciary cash management` },
+          { id: `dev-5`, slot: `16:30`, title: `Prepare Register of Parcel Owners & hand over admin office, plans, warranties & accounts before management period ends (ss. 14, 28)`, rule: `Audited accounts due within 3 months if unaudited at handover` }
+        ]
+      },
+      jmc: {
+        heading: `Joint Management Body (JMB) & JMC Duties`,
+        ref: `Sections 16–35, Second & Third Schedules`,
+        tasks: [
+          { id: `jmc-1`, slot: `09:00`, title: `Confirm JMB name registration with Commissioner within 30 days of first AGM (s. 18(1))`, rule: `First AGM must be within 12 months of vacant possession` },
+          { id: `jmc-2`, slot: `10:30`, title: `Deposit maintenance & sinking fund receipts within 7 working days; invest excess > RM 10,000 (ss. 34–35)`, rule: `Sinking fund must be at least 10% of maintenance charge` },
+          { id: `jmc-3`, slot: `13:30`, title: `Verify no maintenance contract exceeds 12 months duration (s. 19(2))`, rule: `Statutory cap on JMB contract length` },
+          { id: `jmc-4`, slot: `15:00`, title: `Display signed JMC meeting minutes on the notice board within 21 days (Fourth Schedule, para. 8(2))`, rule: `Chairman must hold committee meetings at least every 2 months` },
+          { id: `jmc-5`, slot: `16:30`, title: `Prepare for handover to Management Corporation within 1 month of MC's first AGM & dissolution at 3 months (s. 25)`, rule: `File audited accounts with Commissioner within 14 days of audit` }
+        ]
+      },
+      mc: {
+        heading: `Management Corporation & Sub-MC Duties`,
+        ref: `Sections 46–75, Fourth & Seventh Schedules`,
+        tasks: [
+          { id: `mc-1`, slot: `09:00`, title: `Update Subsidiary Roll particulars & notify Commissioner within 30 days of any committee officer change (ss. 59(3), 65)`, rule: `Fine up to RM 20,000 + RM 100/day for late secretary notice` },
+          { id: `mc-2`, slot: `10:30`, title: `Post list of eligible voters on notice board at least 7 days before any general meeting (Fourth Schedule, para. 15)`, rule: `Proprietors in arrears on 7th day prior cannot vote` },
+          { id: `mc-3`, slot: `13:30`, title: `File certified audited accounts, resolutions & AGM minutes with Commissioner within 28 days of general meeting (para. 8(8))`, rule: `Annual audit by approved company auditor required` },
+          { id: `mc-4`, slot: `15:00`, title: `Check 3-year registered valuer reinstatement valuation & damage policy coverage (ss. 82–83)`, rule: `Paid out of Maintenance Account` },
+          { id: `mc-5`, slot: `16:30`, title: `Serve at least 14 days' written notice before Tribunal claim or Form A Warrant of Attachment (ss. 71–72)`, rule: `Unpaid sums create a statutory first charge on the parcel` }
+        ]
+      },
+      owner: {
+        heading: `Parcel Owner & Subsidiary Proprietor Checklist`,
+        ref: `Sections 11, 23, 29, 66, 97 & 129`,
+        tasks: [
+          { id: `own-1`, slot: `09:00`, title: `Pay maintenance charge & 10% sinking fund within 14 days of notice to preserve voting & election rights (ss. 11, 23, 42)`, rule: `Avoid up to 10% p.a. interest & 7-day pre-AGM disqualification` },
+          { id: `own-2`, slot: `10:30`, title: `Request statutory certificate of charges, arrears & committed funds before buying or selling a parcel (ss. 29, 66)`, rule: `Protects prospective purchaser on repair liabilities (s. 48(4))` },
+          { id: `own-3`, slot: `13:30`, title: `Submit written AGM motions or proxy instrument at least 7 days before a general meeting (Fourth Schedule, paras. 14, 19)`, rule: `One person may act as proxy for only 1 proprietor per meeting` },
+          { id: `own-4`, slot: `15:00`, title: `Inspect books of accounts during office hours (fee capped at RM 50 per inspection, Fourth Schedule, para. 8(6)(b))`, rule: `Right of subsidiary proprietor or chargee` },
+          { id: `own-5`, slot: `16:30`, title: `Document any ceiling dampness or leakage immediately to invoke s. 129 upper-parcel defect presumption before the Tribunal`, rule: `Claims up to RM 250,000; Limitation Ordinance does not apply` }
+        ]
+      }
+    };
+
+    const JURISDICTION_CLAIMS = [
+      { id: 1, cat: `defects`, text: `Exercise, performance, or failure to perform any statutory function, duty, or power under the Ordinance.` },
+      { id: 2, cat: `defects`, text: `Dispute on costs or repairs for a defect in a parcel, building/land, common property, or limited common property.` },
+      { id: 3, cat: `money`, text: `Recovery of Maintenance Charge, Sinking Fund contribution, interest, or statutory debt due to the management body.` },
+      { id: 4, cat: `money`, text: `Compelling developer, JMB, MC, or Sub-MC to pay arrears of remuneration or fees owing to a property manager/agent.` },
+      { id: 5, cat: `governance`, text: `Order to convene a general meeting.` },
+      { id: 6, cat: `governance`, text: `Order to invalidate meeting proceedings where any provision of the Ordinance has been contravened.` },
+      { id: 7, cat: `governance`, text: `Order to nullify a resolution where voting rights were denied or due notice was not given.` },
+      { id: 8, cat: `governance`, text: `Order to nullify a resolution passed at a general meeting.` },
+      { id: 9, cat: `governance`, text: `Order to revoke an amendment of by-laws having regard to proprietors' interests.` },
+      { id: 10, cat: `money`, text: `Order to vary the late-payment interest rate fixed for maintenance charges or sinking fund contributions.` },
+      { id: 11, cat: `money`, text: `Order to vary the amount of insurance to be provided.` },
+      { id: 12, cat: `money`, text: `Order to pursue an insurance claim.` },
+      { id: 13, cat: `defects`, text: `Order compelling a developer, JMB, MC, or Sub-MC to supply information or documents.` },
+      { id: 14, cat: `defects`, text: `Order to give consent to effect alterations to any common property or limited common property.` },
+      { id: 15, cat: `governance`, text: `Order to affirm, vary, or revoke a decision of the Commissioner of Buildings.` },
+      { id: 16, cat: `defects`, text: `Order under section 69 to appoint an administrator for a management corporation.` }
+    ];
+
+    const QUIZ_FAQ_DATA = [
+      {
+        id: `q1`,
+        question: `1. When does a developer's management period end after a Joint Management Body (JMB) is formed?`,
+        options: [
+          `Immediately on the day of the first AGM`,
+          `One month after the establishment of the JMB (unless extended by the Commissioner)`,
+          `Three months after the first AGM`,
+          `Twelve months after Vacant Possession`
+        ],
+        correctIdx: 1,
+        explanation: `Under section 6(2), the "developer's management period" runs from the date of issuance of the occupation permit until one month after the establishment of the JMB, or such other time as may be extended by the Commissioner.`
+      },
+      {
+        id: `q2`,
+        question: `2. Can a developer nominate its employees to sit on the Joint Management Committee (JMC) for unsold parcels?`,
+        options: [
+          `Yes, one nominee per unsold parcel`,
+          `Yes, up to 49% of the JMC`,
+          `No — the developer cannot nominate any person for election in respect of unsold parcels`,
+          `Only if the Commissioner grants written leave`
+        ],
+        correctIdx: 2,
+        explanation: `Under section 20(2)(f)–(h), the developer counts as one person for quorum and has voting rights for unsold parcels, but is expressly NOT eligible to nominate any person for election as a JMC member in respect of unsold parcels.`
+      },
+      {
+        id: `q3`,
+        question: `3. What threshold is required to pass a Comprehensive Resolution (e.g. creating Limited Common Property or terminating a strata scheme)?`,
+        options: [
+          `21 days' notice and 75% of valid votes cast at the meeting`,
+          `21 days' notice and 100% of votes present`,
+          `30 days' notice and 90% of aggregate share units on a poll within 60 days`,
+          `14 days' notice and simple majority on a show of hands`
+        ],
+        correctIdx: 2,
+        explanation: `Section 2 defines a "comprehensive resolution" as requiring at least 30 days' notice specifying the motion, and at the end of 60 days after the meeting is convened, valid votes on a poll totalling at least 90% of the aggregate share units of all subsidiary proprietors.`
+      },
+      {
+        id: `q4`,
+        question: `4. What is the maximum consecutive term limit for a Management Committee Chairman, Secretary, or Treasurer?`,
+        options: [
+          `One term only`,
+          `Two consecutive terms (unless varied by special resolution)`,
+          `Three consecutive terms`,
+          `No term limit applies`
+        ],
+        correctIdx: 1,
+        explanation: `Under Fourth Schedule, paragraphs 2(5) and 2(7), no Chairman, Secretary, or Treasurer may hold office for more than two consecutive terms, and no Management Committee member may hold office for more than three consecutive terms, unless otherwise determined by a special resolution.`
+      },
+      {
+        id: `q5`,
+        question: `5. Who insures a building standing on a "land parcel" under Part VIII?`,
+        options: [
+          `The Management Corporation under a master damage policy`,
+          `The Subsidiary Management Corporation`,
+          `Each parcel owner or subsidiary proprietor insures their own building on the land parcel`,
+          `The developer indefinitely`
+        ],
+        correctIdx: 2,
+        explanation: `Section 86 expressly exempts land parcels from the mandatory Part VIII building insurance duty: each parcel owner or subsidiary proprietor is responsible for insuring their own building on the land parcel.`
+      },
+      {
+        id: `q6`,
+        question: `6. If water dampness appears on a parcel's ceiling directly beneath an upper unit, who bears the initial burden of proof?`,
+        options: [
+          `The lower parcel owner must prove negligence by the upper owner`,
+          `The defect is presumed to be within the upper parcel (or upper common property) unless proved otherwise`,
+          `Liability is automatically split 50/50`,
+          `The local authority must determine fault before any claim`
+        ],
+        correctIdx: 1,
+        explanation: `Section 129 creates a statutory presumption in court and Tribunal proceedings: dampness, moisture, or water penetration on a ceiling below another parcel or common property is presumed to be a defect in that upper parcel or common property in the absence of proof to the contrary.`
+      },
+      {
+        id: `q7`,
+        question: `7. Are lawyers (advocates) automatically allowed to represent parties at a Strata Management Tribunal hearing?`,
+        options: [
+          `Yes, any party may bring an advocate as of right`,
+          `No — advocates are barred unless the matter involves complex issues of law AND one party would suffer severe financial hardship`,
+          `Only the developer and MC may use advocates`,
+          `Only for claims above RM 50,000`
+        ],
+        correctIdx: 1,
+        explanation: `Under section 100(2)–(3), no party may be represented by an advocate unless the Tribunal considers the matter involves complex issues of law and one party will suffer severe financial hardship without an advocate (in which case the other party is also entitled to representation).`
+      },
+      {
+        id: `q8`,
+        question: `8. What is the maximum fine a JMB or Management Corporation may impose for breaching a by-law under the Fifth Schedule?`,
+        options: [
+          `RM 100`,
+          `RM 200`,
+          `RM 500`,
+          `RM 5,000`
+        ],
+        correctIdx: 1,
+        explanation: `Item 9 of the Fifth Schedule restricts by-law fines to an amount not exceeding RM 200 against any parcel owner, occupant, or invitee who breaches any by-law.`
+      }
+    ];
+
+    /* --- Persistent State Shape --- */
+    let appState = {
+      role: `developer`,
+      checkedTasks: {},
+      customTasks: { developer: [], jmc: [], mc: [], owner: [] },
+      quizAnswers: {}
+    };
+
+    async function persistAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          await window.notebookAppApi.setAppState(appState);
+        }
+      } catch (e) {
+        /* Graceful fallback if preview host has no active shim */
+      }
+    }
+
+    async function loadAppState() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            if (saved.role && PLANNER_TASKS_BY_ROLE[saved.role]) appState.role = saved.role;
+            if (saved.checkedTasks && typeof saved.checkedTasks === `object`) appState.checkedTasks = saved.checkedTasks;
+            if (saved.customTasks && typeof saved.customTasks === `object`) {
+              [`developer`, `jmc`, `mc`, `owner`].forEach(function (r) {
+                if (Array.isArray(saved.customTasks[r])) appState.customTasks[r] = saved.customTasks[r];
+              });
+            }
+            if (saved.quizAnswers && typeof saved.quizAnswers === `object`) appState.quizAnswers = saved.quizAnswers;
+          }
+        }
+      } catch (e) {
+        /* Ignore storage error and use default state */
+      }
+    }
+
+    /* --- Calculator Handlers (Dual-input sync, dedicated directions) --- */
+    function syncSuFromSlider(val) {
+      const inp = document.getElementById(`input-parcel-su`);
+      if (inp) inp.value = val;
+      recalcStatutoryLevy();
+    }
+    function syncSuFromNumber(val) {
+      const sl = document.getElementById(`slider-parcel-su`);
+      if (sl) sl.value = Math.min(500, Math.max(1, Number(val) || 1));
+      recalcStatutoryLevy();
+    }
+    function syncAggFromSlider(val) {
+      const inp = document.getElementById(`input-agg-su`);
+      if (inp) inp.value = val;
+      recalcStatutoryLevy();
+    }
+    function syncAggFromNumber(val) {
+      const sl = document.getElementById(`slider-agg-su`);
+      if (sl) sl.value = Math.min(50000, Math.max(100, Number(val) || 100));
+      recalcStatutoryLevy();
+    }
+    function syncExpFromSlider(val) {
+      const inp = document.getElementById(`input-total-exp`);
+      if (inp) inp.value = val;
+      recalcStatutoryLevy();
+    }
+    function syncExpFromNumber(val) {
+      const sl = document.getElementById(`slider-total-exp`);
+      if (sl) sl.value = Math.min(200000, Math.max(1000, Number(val) || 1000));
+      recalcStatutoryLevy();
+    }
+
+    function recalcStatutoryLevy() {
+      const suEl = document.getElementById(`input-parcel-su`);
+      const aggEl = document.getElementById(`input-agg-su`);
+      const expEl = document.getElementById(`input-total-exp`);
+      const sfEl = document.getElementById(`select-sf-rate`);
+      if (!suEl || !aggEl || !expEl || !sfEl) return;
+
+      const parcelSu = Math.max(1, Number(suEl.value) || 1);
+      const aggSu = Math.max(parcelSu, Number(aggEl.value) || 1);
+      const totalExp = Math.max(0, Number(expEl.value) || 0);
+      const sfPct = Math.max(10, Number(sfEl.value) || 10);
+
+      const ratio = parcelSu / aggSu;
+      const maint = totalExp * ratio;
+      const sf = maint * (sfPct / 100);
+      const total = maint + sf;
+      const annualInterest = total * 0.10;
+      const dailyInterest = annualInterest / 365;
+
+      const outPct = document.getElementById(`out-share-pct`);
+      const outMaint = document.getElementById(`out-maint-rm`);
+      const outSf = document.getElementById(`out-sf-rm`);
+      const outTotal = document.getElementById(`out-total-rm`);
+      const outNote = document.getElementById(`out-arrears-note`);
+
+      if (outPct) outPct.textContent = `${(ratio * 100).toFixed(2)}%`;
+      if (outMaint) outMaint.textContent = `RM ${maint.toFixed(2)}`;
+      if (outSf) outSf.textContent = `RM ${sf.toFixed(2)}`;
+      if (outTotal) outTotal.textContent = `RM ${total.toFixed(2)}`;
+      if (outNote) {
+        outNote.textContent = `If unpaid past 14 days, maximum statutory interest of 10% p.a. adds up to RM ${annualInterest.toFixed(2)} per year (approx. RM ${dailyInterest.toFixed(2)}/day on this instalment), and unpaid sums form a first charge on the parcel (ss. 32(4), 71(4)).`;
+      }
+    }
+
+    /* --- 3D Flip Card Toggle --- */
+    function toggleFlipCard(btn) {
+      if (!btn) return;
+      const flipped = btn.classList.toggle(`is-flipped`);
+      btn.setAttribute(`aria-pressed`, flipped ? `true` : `false`);
+    }
+
+    /* --- Interactive Daily Compliance Planner --- */
+    function selectPlannerRole(role) {
+      if (!PLANNER_TASKS_BY_ROLE[role]) return;
+      appState.role = role;
+      const pills = document.querySelectorAll(`#role-pills .role-pill`);
+      pills.forEach(function (p) {
+        p.classList.toggle(`is-active`, p.dataset.role === role);
+      });
+      renderPlannerTasks();
+      persistAppState();
+    }
+
+    function togglePlannerTask(taskId) {
+      appState.checkedTasks[taskId] = !appState.checkedTasks[taskId];
+      renderPlannerTasks();
+      persistAppState();
+    }
+
+    function removeCustomPlannerTask(role, idx) {
+      if (!appState.customTasks[role]) return;
+      const removed = appState.customTasks[role].splice(idx, 1);
+      if (removed && removed[0] && removed[0].id) {
+        delete appState.checkedTasks[removed[0].id];
+      }
+      renderPlannerTasks();
+      persistAppState();
+    }
+
+    function addCustomPlannerTask() {
+      const slotEl = document.getElementById(`planner-slot`);
+      const textEl = document.getElementById(`planner-custom-text`);
+      const fbEl = document.getElementById(`planner-feedback`);
+      if (!slotEl || !textEl) return;
+
+      const text = textEl.value.trim();
+      if (text.length < 4) {
+        if (fbEl) fbEl.textContent = `Please enter at least 4 characters describing the compliance task.`;
+        return;
+      }
+
+      const role = appState.role;
+      if (!appState.customTasks[role]) appState.customTasks[role] = [];
+      appState.customTasks[role].push({
+        id: `custom-${role}-${Date.now()}`,
+        slot: slotEl.value,
+        title: text,
+        rule: `Added to daily schedule`,
+        isCustom: true
+      });
+      textEl.value = ``;
+      if (fbEl) fbEl.textContent = `Task scheduled for ${slotEl.value}.`;
+      renderPlannerTasks();
+      persistAppState();
+    }
+
+    function renderPlannerTasks() {
+      const roleData = PLANNER_TASKS_BY_ROLE[appState.role] || PLANNER_TASKS_BY_ROLE.developer;
+      const headingEl = document.getElementById(`planner-role-heading`);
+      const refEl = document.getElementById(`planner-role-ref`);
+      const listEl = document.getElementById(`planner-task-list`);
+      const progTextEl = document.getElementById(`planner-progress-text`);
+      const progPctEl = document.getElementById(`planner-progress-pct`);
+      const progBarEl = document.getElementById(`planner-progress-bar`);
+
+      if (headingEl) headingEl.textContent = roleData.heading;
+      if (refEl) refEl.textContent = roleData.ref;
+      if (!listEl) return;
+
+      const customList = appState.customTasks[appState.role] || [];
+      const allTasks = roleData.tasks.concat(customList);
+
+      let doneCount = 0;
+      listEl.innerHTML = ``;
+
+      allTasks.forEach(function (task, idx) {
+        const checked = Boolean(appState.checkedTasks[task.id]);
+        if (checked) doneCount += 1;
+
+        const row = document.createElement(`div`);
+        row.className = `planner-item` + (checked ? ` is-done` : ``);
+
+        const cb = document.createElement(`input`);
+        cb.type = `checkbox`;
+        cb.className = `planner-check`;
+        cb.id = `chk-${task.id}`;
+        cb.checked = checked;
+        cb.setAttribute(`aria-label`, task.title);
+        cb.onchange = function () { togglePlannerTask(task.id); };
+
+        const body = document.createElement(`div`);
+        const lbl = document.createElement(`label`);
+        lbl.setAttribute(`for`, cb.id);
+        lbl.style.fontWeight = `600`;
+        lbl.style.cursor = `pointer`;
+        lbl.style.display = `block`;
+        lbl.textContent = task.title;
+
+        const sub = document.createElement(`span`);
+        sub.className = `field-hint`;
+        sub.textContent = task.rule;
+
+        body.appendChild(lbl);
+        body.appendChild(sub);
+
+        const rightCol = document.createElement(`div`);
+        rightCol.style.display = `flex`;
+        rightCol.style.flexDirection = `column`;
+        rightCol.style.alignItems = `flex-end`;
+        rightCol.style.gap = `0.35rem`;
+
+        const slotBadge = document.createElement(`span`);
+        slotBadge.className = `planner-slot-badge`;
+        slotBadge.textContent = task.slot;
+        rightCol.appendChild(slotBadge);
+
+        if (task.isCustom) {
+          const customIndex = idx - roleData.tasks.length;
+          const delBtn = document.createElement(`button`);
+          delBtn.type = `button`;
+          delBtn.className = `role-pill`;
+          delBtn.style.minHeight = `32px`;
+          delBtn.style.padding = `2px 8px`;
+          delBtn.textContent = `Remove`;
+          delBtn.onclick = function () { removeCustomPlannerTask(appState.role, customIndex); };
+          rightCol.appendChild(delBtn);
+        }
+
+        row.appendChild(cb);
+        row.appendChild(body);
+        row.appendChild(rightCol);
+        listEl.appendChild(row);
+      });
+
+      const totalCount = allTasks.length;
+      const pct = totalCount > 0 ? Math.round((doneCount / totalCount) * 100) : 0;
+      if (progTextEl) progTextEl.textContent = `${doneCount} / ${totalCount} Done`;
+      if (progPctEl) progPctEl.textContent = `${pct}%`;
+      if (progBarEl) progBarEl.style.width = `${pct}%`;
+    }
+
+    function resetPlannerProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Confirm Reset`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `Reset Checklist`;
+      appState.checkedTasks = {};
+      appState.customTasks = { developer: [], jmc: [], mc: [], owner: [] };
+      const fbEl = document.getElementById(`planner-feedback`);
+      if (fbEl) fbEl.textContent = `Daily checklist reset.`;
+      renderPlannerTasks();
+      persistAppState();
+    }
+
+    function exportPlannerCsv() {
+      const roleData = PLANNER_TASKS_BY_ROLE[appState.role] || PLANNER_TASKS_BY_ROLE.developer;
+      const allTasks = roleData.tasks.concat(appState.customTasks[appState.role] || []);
+      const lines = [`Role,Time Slot,Completed,Task,Statutory Note`];
+      allTasks.forEach(function (t) {
+        const done = appState.checkedTasks[t.id] ? `Yes` : `No`;
+        const cleanTitle = `"` + String(t.title).replace(/"/g, `""`) + `"`;
+        const cleanRule = `"` + String(t.rule).replace(/"/g, `""`) + `"`;
+        lines.push(`${appState.role.toUpperCase()},${t.slot},${done},${cleanTitle},${cleanRule}`);
+      });
+      const csv = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: csv,
+          contentType: `text/csv`,
+          encoding: `UTF-8`,
+          filename: `strata_cap76_planner_${appState.role}.csv`
+        });
+      }
+      const fbEl = document.getElementById(`planner-feedback`);
+      if (fbEl) fbEl.textContent = `Exported ${allTasks.length} scheduled items to CSV.`;
+    }
+
+    /* --- Jurisdiction Filter --- */
+    function filterJurisdiction(cat, btn) {
+      const container = document.getElementById(`jurisdiction-list`);
+      if (!container) return;
+      if (btn) {
+        document.querySelectorAll(`#jurisdiction-filters .role-pill`).forEach(function (b) {
+          b.classList.remove(`is-active`);
+        });
+        btn.classList.add(`is-active`);
+      }
+      const filtered = cat === `all`
+        ? JURISDICTION_CLAIMS
+        : JURISDICTION_CLAIMS.filter(function (c) { return c.cat === cat; });
+
+      container.innerHTML = ``;
+      filtered.forEach(function (item) {
+        const div = document.createElement(`div`);
+        div.className = `jurisdiction-chip`;
+        const num = document.createElement(`strong`);
+        num.textContent = `#${item.id}`;
+        const txt = document.createTextNode(item.text);
+        div.appendChild(num);
+        div.appendChild(txt);
+        container.appendChild(div);
+      });
+    }
+
+    /* --- Quiz-Style FAQ Accordion --- */
+    function toggleQuizAccordion(idx) {
+      const items = document.querySelectorAll(`#quiz-accordion .quiz-item`);
+      const target = items[idx];
+      if (!target) return;
+      const isOpen = target.classList.toggle(`is-open`);
+      const trigger = target.querySelector(`.quiz-trigger`);
+      if (trigger) trigger.setAttribute(`aria-expanded`, isOpen ? `true` : `false`);
+    }
+
+    function answerQuizQuestion(qId, optIdx) {
+      appState.quizAnswers[qId] = optIdx;
+      renderQuizAccordion(qId);
+      persistAppState();
+    }
+
+    function resetQuizScores(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `Confirm Reset`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.textContent = `Reset Quiz`;
+      appState.quizAnswers = {};
+      renderQuizAccordion(null);
+      persistAppState();
+    }
+
+    function renderQuizAccordion(keepOpenId) {
+      const container = document.getElementById(`quiz-accordion`);
+      const scoreEl = document.getElementById(`quiz-score-readout`);
+      const barEl = document.getElementById(`quiz-progress-bar`);
+      if (!container) return;
+
+      const previouslyOpen = new Set();
+      container.querySelectorAll(`.quiz-item.is-open`).forEach(function (el) {
+        if (el.dataset.qid) previouslyOpen.add(el.dataset.qid);
+      });
+      if (keepOpenId) previouslyOpen.add(keepOpenId);
+
+      let correctCount = 0;
+      container.innerHTML = ``;
+
+      QUIZ_FAQ_DATA.forEach(function (item, idx) {
+        const chosen = appState.quizAnswers[item.id];
+        const hasAnswered = typeof chosen === `number`;
+        if (hasAnswered && chosen === item.correctIdx) correctCount += 1;
+
+        const isOpen = previouslyOpen.has(item.id) || (keepOpenId === null && idx === 0 && !hasAnswered);
+
+        const wrap = document.createElement(`article`);
+        wrap.className = `quiz-item` + (isOpen ? ` is-open` : ``);
+        wrap.dataset.qid = item.id;
+
+        const trigger = document.createElement(`button`);
+        trigger.type = `button`;
+        trigger.className = `quiz-trigger`;
+        trigger.setAttribute(`aria-expanded`, isOpen ? `true` : `false`);
+        trigger.onclick = function () { toggleQuizAccordion(idx); };
+
+        const qSpan = document.createElement(`span`);
+        qSpan.textContent = item.question;
+
+        const iconWrap = document.createElement(`span`);
+        iconWrap.className = `quiz-chevron`;
+        iconWrap.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>`;
+
+        trigger.appendChild(qSpan);
+        trigger.appendChild(iconWrap);
+
+        const panel = document.createElement(`div`);
+        panel.className = `quiz-panel`;
+
+        const optGrid = document.createElement(`div`);
+        optGrid.className = `quiz-options`;
+
+        item.options.forEach(function (optText, oIdx) {
+          const obtn = document.createElement(`button`);
+          obtn.type = `button`;
+          obtn.className = `quiz-opt-btn`;
+          if (hasAnswered) {
+            if (oIdx === item.correctIdx) obtn.classList.add(`is-correct`);
+            else if (oIdx === chosen) obtn.classList.add(`is-wrong`);
+          }
+          obtn.textContent = optText;
+          obtn.onclick = function () { answerQuizQuestion(item.id, oIdx); };
+          optGrid.appendChild(obtn);
+        });
+
+        panel.appendChild(optGrid);
+
+        if (hasAnswered) {
+          const ansBox = document.createElement(`div`);
+          ansBox.className = `quiz-answer-box`;
+          const prefix = chosen === item.correctIdx ? `Correct — ` : `Statutory Answer — `;
+          const strong = document.createElement(`strong`);
+          strong.style.color = chosen === item.correctIdx ? `var(--positive)` : `var(--pink-bright)`;
+          strong.textContent = prefix;
+          ansBox.appendChild(strong);
+          ansBox.appendChild(document.createTextNode(item.explanation));
+          panel.appendChild(ansBox);
+        }
+
+        wrap.appendChild(trigger);
+        wrap.appendChild(panel);
+        container.appendChild(wrap);
+      });
+
+      const pct = Math.round((correctCount / QUIZ_FAQ_DATA.length) * 100);
+      if (scoreEl) scoreEl.textContent = `${correctCount} / ${QUIZ_FAQ_DATA.length} Answered Correctly`;
+      if (barEl) barEl.style.width = `${pct}%`;
+    }
+
+    /* --- Visual Motion: 3D Hero Tilt, Magnetic Buttons, Scroll Parallax, Counters & Timeline Glow --- */
+    function setupInteractiveMotion() {
+      const reducedMotion = window.matchMedia && window.matchMedia(`(prefers-reduced-motion: reduce)`).matches;
+
+      /* Hero 3D Tilt */
+      const stage = document.getElementById(`hero-tilt-stage`);
+      const rig = document.getElementById(`hero-3d-rig`);
+      if (stage && rig && !reducedMotion) {
+        let targetRx = 0;
+        let targetRy = 0;
+        let rafPending = false;
+
+        stage.addEventListener(`mousemove`, function (e) {
+          const rect = stage.getBoundingClientRect();
+          const nx = (e.clientX - rect.left) / rect.width - 0.5;
+          const ny = (e.clientY - rect.top) / rect.height - 0.5;
+          targetRy = nx * 16;
+          targetRx = -ny * 14;
+          if (!rafPending) {
+            rafPending = true;
+            requestAnimationFrame(function () {
+              rig.style.transform = `rotateX(${targetRx.toFixed(2)}deg) rotateY(${targetRy.toFixed(2)}deg)`;
+              rafPending = false;
+            });
+          }
+        });
+
+        stage.addEventListener(`mouseleave`, function () {
+          rig.style.transform = `rotateX(0deg) rotateY(0deg)`;
+        });
+      }
+
+      /* Magnetic Buttons */
+      if (!reducedMotion) {
+        document.querySelectorAll(`[data-magnetic]`).forEach(function (btn) {
+          btn.addEventListener(`mousemove`, function (e) {
+            const rect = btn.getBoundingClientRect();
+            const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.18;
+            const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.18;
+            btn.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+          });
+          btn.addEventListener(`mouseleave`, function () {
+            btn.style.transform = `translate3d(0, 0, 0)`;
+          });
+        });
+      }
+
+      /* Intersection Observer for Reveals, Animated Progress Bars & Counters */
+      const revealEls = document.querySelectorAll(`.reveal-on-scroll`);
+      if (`IntersectionObserver` in window && !reducedMotion) {
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add(`is-visible`);
+
+            entry.target.querySelectorAll(`.progress-fill[data-width]`).forEach(function (bar) {
+              bar.style.width = bar.dataset.width;
+            });
+
+            entry.target.querySelectorAll(`.count-up[data-target]`).forEach(function (numEl) {
+              if (numEl.dataset.counted === `true`) return;
+              numEl.dataset.counted = `true`;
+              const targetVal = Number(numEl.dataset.target) || 0;
+              const suffix = numEl.dataset.suffix || ``;
+              const start = performance.now();
+              const duration = 900;
+              function step(now) {
+                const t = Math.min(1, (now - start) / duration);
+                const eased = 1 - Math.pow(1 - t, 3);
+                numEl.textContent = `${Math.round(targetVal * eased)}${suffix}`;
+                if (t < 1) requestAnimationFrame(step);
+              }
+              requestAnimationFrame(step);
+            });
+
+            io.unobserve(entry.target);
+          });
+        }, { threshold: 0.1 });
+
+        revealEls.forEach(function (el) { io.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add(`is-visible`); });
+        document.querySelectorAll(`.progress-fill[data-width]`).forEach(function (bar) {
+          bar.style.width = bar.dataset.width;
+        });
+        document.querySelectorAll(`.count-up[data-target]`).forEach(function (numEl) {
+          numEl.textContent = `${numEl.dataset.target}${numEl.dataset.suffix || ``}`;
+        });
+      }
+
+      /* Scroll Progress, Timeline Glow Spine, Nav Active Spy & Subtle Parallax */
+      const scrollBar = document.getElementById(`scroll-progress-bar`);
+      const timelineRoot = document.getElementById(`timeline-root`);
+      const timelineGlow = document.getElementById(`timeline-glow-bar`);
+      const blobLayer = document.getElementById(`parallax-blobs`);
+      const parallaxCards = document.querySelectorAll(`[data-parallax-speed]`);
+      const navLinks = document.querySelectorAll(`.nav-link`);
+      const sections = document.querySelectorAll(`main section[id]`);
+
+      let scrollTicking = false;
+      function onScrollFrame() {
+        scrollTicking = false;
+        const scrollTop = window.scrollY || window.pageYOffset || 0;
+        const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const scrollPct = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
+
+        if (scrollBar) scrollBar.style.width = `${scrollPct.toFixed(1)}%`;
+
+        if (timelineRoot && timelineGlow) {
+          const rect = timelineRoot.getBoundingClientRect();
+          const viewMid = window.innerHeight * 0.65;
+          const progress = Math.min(100, Math.max(10, ((viewMid - rect.top) / Math.max(1, rect.height)) * 100));
+          timelineGlow.style.height = `${progress.toFixed(1)}%`;
+        }
+
+        if (!reducedMotion) {
+          if (blobLayer) {
+            const offset = Math.min(140, scrollTop * 0.045);
+            blobLayer.style.transform = `translate3d(0, -${offset.toFixed(1)}px, 0)`;
+          }
+          parallaxCards.forEach(function (card) {
+            const speed = Number(card.dataset.parallaxSpeed) || 0;
+            const rect = card.getBoundingClientRect();
+            const centerDelta = rect.top + rect.height / 2 - window.innerHeight / 2;
+            const shift = Math.max(-24, Math.min(24, centerDelta * speed));
+            card.style.transform = `translate3d(0, ${shift.toFixed(1)}px, 0)`;
+          });
+        }
+
+        let activeId = ``;
+        sections.forEach(function (sec) {
+          const r = sec.getBoundingClientRect();
+          if (r.top <= 140 && r.bottom >= 140) activeId = sec.id;
+        });
+        if (activeId) {
+          navLinks.forEach(function (lnk) {
+            lnk.classList.toggle(`is-active`, lnk.getAttribute(`href`) === `#${activeId}`);
+          });
+        }
+      }
+
+      window.addEventListener(`scroll`, function () {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          requestAnimationFrame(onScrollFrame);
+        }
+      }, { passive: true });
+      onScrollFrame();
+    }
+
+    /* --- Initialisation --- */
+    async function initApp() {
+      await loadAppState();
+      selectPlannerRole(appState.role);
+      recalcStatutoryLevy();
+      filterJurisdiction(`all`, null);
+      renderQuizAccordion(null);
+      setupInteractiveMotion();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, initApp);
+  </script>
+</body>
+</html>
